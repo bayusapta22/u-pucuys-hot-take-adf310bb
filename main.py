@@ -1,6 +1,6 @@
 """Hot Take — one line on AI coding agents, written to /output/entry.txt.
 
-Deterministic, standard library only, no network.
+Deterministic, standard library only, no network — one unhedged sentence.
 """
 
 import os
